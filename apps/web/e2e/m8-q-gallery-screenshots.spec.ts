@@ -1,5 +1,5 @@
 // `pnpm screenshots` for M8 Q (ADR-0100): the M8 gallery. Every screen of the sample project (one equipment per type), the
-// menus, every dialog and Home, in each of the three styles, light and dark, at 1366×768 and 1920×1080. Writes to
+// menus, every dialog and Home, in every style (four since ADR-0113), light and dark, at 1366×768 and 1920×1080. Writes to
 // screenshots/m8/q/ (copy the folder to the project's shared screenshots folder). One test per style/theme/size so the
 // set can be re-taken in parts: `pnpm screenshots -g "m8-q drafting"`.
 import { expect, test, type Page } from '@playwright/test';
